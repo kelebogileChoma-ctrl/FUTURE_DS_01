@@ -1,0 +1,27 @@
+
+SUPERSTORE SALES ANALYSIS - KEY INSIGHTS
+==========================================
+
+Revenue Trend:
+- Revenue grew from $484,247 in 2014 to $733,215 in 2017
+- Consistent growth every year except a slight dip in 2015
+
+Top Product:
+- Canon imageCLASS 2200 Advanced Copier is the best seller at $61,599
+
+Sales by Category:
+- Technology leads with $836,154 in sales
+- Furniture and Office Supplies are close behind
+
+Profit by Category:
+- Technology is most profitable at $145,454
+- Furniture has HIGH sales but very LOW profit ($18,451) - pricing issue
+
+Regional Performance:
+- West is the strongest region at $725,457
+- South is the weakest at $391,721
+
+Recommendations:
+1. Invest more in Technology - highest sales AND profit
+2. Review Furniture pricing - too many discounts hurting profit
+3. Focus marketing efforts on growing the South region
