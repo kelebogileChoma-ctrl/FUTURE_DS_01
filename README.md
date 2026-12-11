@@ -1,50 +1,58 @@
-[FUTURE_DS_02_README.md](https://github.com/user-attachments/files/36219588/FUTURE_DS_02_README.md)
-# Customer Retention and Churn Analysis
+[FUTURE_DS_01_README.md](https://github.com/user-attachments/files/36219659/FUTURE_DS_01_README.md)
+# Business Sales Performance Analytics
 
-**Future Interns Data Science & Analytics Internship, Task 2**
+**Future Interns Data Science & Analytics Internship, Task 1**
 
-Analysis of Telco customer data in Microsoft Excel to understand why customers leave, which customer groups are most likely to churn, and what the business can do to keep them.
+Analysis of Superstore sales data using Python and pandas to find out which products, categories and regions drive revenue and profit, and where the business should focus to grow.
 
 ## Business questions
 
-- Why are customers leaving?
-- Which customer segments are most likely to churn?
-- How long do customers typically stay?
-- What actions can improve retention?
+- How does revenue change over time?
+- Which products generate the most revenue?
+- Which categories and regions are the most profitable?
+- Where should the business focus to grow faster?
 
 ## Dataset
 
-[Telco Customer Churn (Kaggle)](https://www.kaggle.com/datasets/blastchar/telco-customer-churn). It contains customer demographics, services, contract and payment details, tenure, monthly charges and churn status.
+[Superstore Sales Dataset (Kaggle)](https://www.kaggle.com/datasets/vivek468/superstore-dataset-final). It contains orders with region, category, product, sales and profit.
 
 ## Tools
 
-- Microsoft Excel ([add what you used, e.g. pivot tables, formulas, charts])
+- Python
+- pandas (data cleaning and analysis)
+- [Add your charting library, e.g. matplotlib or seaborn]
 
 ## Approach
 
-1. Cleaned and organised the customer data ([list your steps, e.g. fixed blank values, standardised columns]).
-2. Calculated churn rates across contract type, tenure, internet service, payment method and senior status.
-3. Compared the monthly charges of churned and retained customers.
-4. Built graphs of the patterns and wrote a recommendation for each finding.
+1. Loaded the raw sales data and cleaned it ([list your steps, e.g. fixed date formats, removed duplicates, checked for missing values]).
+2. Analysed revenue by year, product, category and region.
+3. Compared sales against profit to find where high sales were not turning into profit.
+4. Visualised the results and wrote business recommendations.
 
-## Key insights and recommendations
+## Key insights
 
-| Finding | Recommendation |
+| Area | Finding |
 |---|---|
-| Month-to-month customers churn at **42.7%**, versus **2.8%** for two-year contracts | Run a contract upgrade campaign offering 1-2 months free to move monthly customers onto annual plans |
-| **47%** of customers in their first 12 months churn | Redesign onboarding with a 90-day success journey and check-ins at day 7, 30 and 60 |
-| Fibre optic customers churn at **41.9%**, versus **19%** for DSL | Run satisfaction surveys for fibre customers and investigate reliability, speed against promise, and support quality. This looks like a product issue |
-| Electronic check users churn at **45.3%**, versus **15-17%** for auto-pay | Offer a monthly bill credit (e.g. $5) to switch to automatic payment |
-| Senior citizens churn at **41.7%**, versus **23.6%** for non-seniors | Create a senior-friendly support tier with dedicated phone support and simpler plans |
-| Churned customers pay **$13.17 more** per month ($74.44 versus $61.27) | Introduce a loyalty rewards programme tied to tenure milestones, so higher-paying customers feel valued |
+| Revenue trend | Revenue grew from $484,247 in 2014 to $733,215 in 2017 (about 51%), with steady growth every year except a slight dip in 2015 |
+| Top product | Canon imageCLASS 2200 Advanced Copier was the best seller at $61,599 |
+| Sales by category | Technology led with $836,154 in sales, with Furniture and Office Supplies close behind |
+| Profit by category | Technology was the most profitable at $145,454. Furniture had high sales but very low profit ($18,451) |
+| Regional performance | West was the strongest region ($725,457) and South the weakest ($391,721) |
+
+## Recommendations
+
+1. **Invest more in Technology.** It has the highest sales and the highest profit.
+2. **Review Furniture pricing.** High sales but very low profit suggests that discounting is hurting margins.
+3. **Grow the South region.** It is the weakest region, so marketing efforts should focus there.
 
 ## Charts
 
-[Add screenshots of your Excel charts here, e.g. `![Churn by contract type](images/churn_by_contract.png)`]
+[Add screenshots of your charts here, e.g. `![Revenue by year](images/revenue_by_year.png)`]
 
 ## Repository contents
 
-- `[your Excel file name]`: the cleaned data, calculations and charts
+- `[your notebook or script name]`: the full analysis
+- `[your dataset file name]`: the data used
 
 ## Author
 
