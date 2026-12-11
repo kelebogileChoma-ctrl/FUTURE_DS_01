@@ -20,11 +20,11 @@ Analysis of Superstore sales data using Python and pandas to find out which prod
 
 - Python
 - pandas (data cleaning and analysis)
-- [Add your charting library, e.g. matplotlib or seaborn]
+- Matplotlib
 
 ## Approach
 
-1. Loaded the raw sales data and cleaned it ([list your steps, e.g. fixed date formats, removed duplicates, checked for missing values]).
+1. Loaded the raw sales data and cleaned it fixed date formats, removed duplicates, checked for missing values.
 2. Analysed revenue by year, product, category and region.
 3. Compared sales against profit to find where high sales were not turning into profit.
 4. Visualised the results and wrote business recommendations.
@@ -44,15 +44,6 @@ Analysis of Superstore sales data using Python and pandas to find out which prod
 1. **Invest more in Technology.** It has the highest sales and the highest profit.
 2. **Review Furniture pricing.** High sales but very low profit suggests that discounting is hurting margins.
 3. **Grow the South region.** It is the weakest region, so marketing efforts should focus there.
-
-## Charts
-
-[Add screenshots of your charts here, e.g. `![Revenue by year](images/revenue_by_year.png)`]
-
-## Repository contents
-
-- `[your notebook or script name]`: the full analysis
-- `[your dataset file name]`: the data used
 
 ## Author
 
